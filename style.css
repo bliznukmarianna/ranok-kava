@@ -1,0 +1,199 @@
+
+:root {
+    --main: #795548;
+    --menu: #4E342E;
+    --accent: #D6A15D;
+    --bg: #FFF8EF;
+    --text: #35251F;
+}
+
+/* Загальні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* Шапка */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 40px;
+    background: var(--main);
+    color: white;
+}
+
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.slogan {
+    opacity: 0.9;
+    font-style: italic;
+}
+
+/* Меню */
+.menu {
+    background: var(--menu);
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0 40px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    display: block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: var(--accent);
+    color: var(--text);
+}
+
+/* Основний вміст */
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Привітання */
+.hero {
+    text-align: center;
+    margin-bottom: 45px;
+    padding: 30px 15px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: var(--main);
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Кнопка */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background: var(--accent);
+    color: var(--text);
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: var(--main);
+    color: white;
+}
+
+/* Заголовок меню */
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    color: var(--main);
+    margin-bottom: 25px;
+}
+
+/* Картки */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 45px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(80, 50, 30, 0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h3 {
+    color: var(--main);
+    margin-bottom: 12px;
+}
+
+.card-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* Відгуки */
+.reviews {
+    text-align: center;
+    padding: 35px 20px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(80, 50, 30, 0.12);
+}
+
+.reviews h2 {
+    color: var(--main);
+    margin-bottom: 15px;
+}
+
+.reviews p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Підвал */
+.footer {
+    text-align: center;
+    padding: 25px;
+    background: var(--text);
+    color: #FFF8EF;
+}
+
+/* Адаптація для телефону */
+@media (max-width: 700px) {
+    .header {
+        padding: 20px;
+    }
+
+    .menu ul {
+        padding: 0;
+    }
+
+    .menu a {
+        padding: 12px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
